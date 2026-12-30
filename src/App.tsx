@@ -2,12 +2,12 @@ import { useEffect, useState, type FormEvent } from 'react';
 
 // Ссылка на установщик из GitHub Releases
 const DOWNLOAD_URL =
-  'https://github.com/Koala-Games/koalacraft-launcher-releases/releases/download/v1.0.0/KoalaCraft-Launcher-Setup-1.0.0.exe';
+  'https://github.com/Koala-Games/koalacraft-launcher-releases/releases/download/v1.1.1/KoalaCraft-Launcher-Setup-1.1.1.exe';
 
 // Адрес backend API (локально; позже можно переопределить через VITE_API_URL)
 const API_URL =
   (import.meta as unknown as { env?: Record<string, string> }).env
-    ?.VITE_API_URL || 'http://localhost:3000';
+    ?.VITE_API_URL || 'https://koalacraft-api.fly.dev';
 
 const SERVERS = [
   { name: 'Hitech', version: '1.16.5', loader: 'Forge', color: '#22c55e', desc: 'Технологии и автоматизация' },
