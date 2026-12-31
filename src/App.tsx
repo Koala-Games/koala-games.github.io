@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent } from 'react';
 
 // Ссылка на установщик из GitHub Releases
 const DOWNLOAD_URL =
-  'https://github.com/Koala-Games/koalacraft-launcher-releases/releases/download/v1.1.1/KoalaCraft-Launcher-Setup-1.1.1.exe';
+  'https://github.com/Koala-Games/koalacraft-launcher-releases/releases/download/v1.2.0/KoalaCraft-Launcher-Setup-1.2.0.exe';
 
 // Адрес backend API (локально; позже можно переопределить через VITE_API_URL)
 const API_URL =
